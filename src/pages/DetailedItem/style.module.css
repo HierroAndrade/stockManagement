@@ -1,0 +1,48 @@
+.detailedItemStyle {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
+.detailedItemStyle h2 {
+    font-size: 50px;
+    font-weight: 300;
+}
+
+.detailedItemStyle p {
+    font-size: 18px;
+}
+
+.actionButtons {
+    display: flex;
+    gap: 20px;
+
+}
+
+
+.actionButtons a {
+    font-size: 18px;
+    padding: 5px 15px;
+    border-radius: 5px;
+    color: black;
+}
+
+.actionButtons a:nth-child(1) {
+    background-color: white;
+}
+
+.actionButtons a:nth-child(2) {
+    background-color: rgb(238, 71, 71);
+}
+
+.highlightedInformations {
+    display: flex;
+    gap: 20px;
+}
+
+.highlightedInformations div {
+    padding: 15px;
+    background-color: rgb(29, 29, 29);
+}

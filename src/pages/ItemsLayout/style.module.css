@@ -1,0 +1,25 @@
+.itemsLayoutStyle {
+    display: flex;
+    flex-direction: column;
+}
+
+.itemsLayoutStyle h1 {
+    margin-top: 15px;
+    font-size: 55px;
+    font-weight: 300;
+}
+
+.itemsLayoutStyle nav {
+    margin-top: 20px;
+    display: flex;
+    gap: 25px;
+    border-bottom: 1px solid rgb(212, 212, 212);
+}
+
+.itemsLayoutStyle nav a {
+    padding: 10px 0;
+}
+
+.secondNavStyle {
+    border-bottom: 1px solid rgb(255, 255, 255);
+}

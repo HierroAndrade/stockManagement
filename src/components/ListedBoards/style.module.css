@@ -1,0 +1,63 @@
+.listedBoard {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.listedBoardHeadRecentItems,
+.listedBoardHeadRunningOutItems {
+    display: flex;
+    width: 100%;
+    height: 60px;
+    background-color: rgb(24, 24, 24);
+    border-radius: 2px;
+    align-items: center;
+    padding: 15px;
+}
+
+.listedBoardBody {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.listedBoardBodyLineRecentItems,
+.listedBoardBodyLineRunningOutItems {
+    display: flex;
+    height: 70px;
+    align-items: center;
+    padding: 15px;
+}
+
+h4 {
+    font-weight: 500;
+}
+
+.listedBoardHeadRecentItems h4:nth-child(1),
+.listedBoardBodyLineRecentItems p:nth-child(1) {
+    width: 70%;
+}
+
+.listedBoardHeadRecentItems h4:nth-child(2),
+.seeDetailedItem {
+    flex: 1;
+}
+
+.listedBoardHeadRunningOutItems h4:nth-child(1),
+.listedBoardBodyLineRunningOutItems p:nth-child(1) {
+    width: 55%;
+}
+
+.listedBoardHeadRunningOutItems h4:nth-child(2),
+.listedBoardHeadRunningOutItems h4:nth-child(3),
+.listedBoardBodyLineRunningOutItems p:nth-child(2),
+.seeDetailedItem {
+    flex: 1;
+}
+
+.seeDetailedItem a {
+    background-color: white;
+    color: black;
+    padding: 5px 20px;
+    border-radius: 5px;
+}

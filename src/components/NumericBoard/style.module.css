@@ -1,0 +1,24 @@
+.numericBoard {
+    flex: 1;
+    background-color: rgb(24, 24, 24);
+    border-radius: 2px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+}
+
+.numericBoard h3 {
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.numericBoard p {
+    font-size: 80px;
+    font-weight: 400;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

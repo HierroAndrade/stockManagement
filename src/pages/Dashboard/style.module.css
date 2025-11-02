@@ -1,0 +1,17 @@
+.dashboardStyle {
+    display: flex;
+    flex-direction: column;
+}
+
+.dashboardStyle h1 {
+    margin-top: 15px;
+    font-size: 55px;
+    font-weight: 300;
+}
+
+.numericInformation,
+.listedInformation {
+    margin-top: 38px;
+    display: flex;
+    gap: 20px;
+}

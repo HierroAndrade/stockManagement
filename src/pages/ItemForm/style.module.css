@@ -1,0 +1,60 @@
+.itemStyle {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto;
+}
+
+.itemStyle h2 {
+    height: 50px;
+}
+
+.firstFormSection {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+}
+
+.formMiniSection {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+}
+
+.formMiniSection input,
+.formMiniSection select,
+.formMiniSection textarea {
+    background-color: rgb(24, 24, 24);
+    border: none;
+    min-height: 40px;
+    padding: 0 10px;
+    border-radius: 5px;
+    resize: none;
+}
+
+.formMiniSection textarea {
+    min-height: 200px;
+    padding: 10px;
+}
+
+.secondFormSection {
+    margin-top: 10px;
+    width: 100%;
+}
+
+.itemStyle button {
+    margin-top: 25px;
+    background-color: rgb(46, 93, 247);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+}
+
+.itemStyle h2 {
+    margin-bottom: 25px;
+    font-weight: 300;
+    font-size: 30px;
+}
